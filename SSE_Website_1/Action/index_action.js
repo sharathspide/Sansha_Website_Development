@@ -3,7 +3,8 @@ const burger = document.querySelector('.burger');
 const links = document.querySelector('.links');
 
 const copyrightYear = document.querySelector('#copyright_year');
-if (copyrightYear) copyrightYear.textContent = new Date().getFullYear();
+copyrightYear.textContent = '2025';
+//if (copyrightYear) copyrightYear.textContent = new Date().getFullYear();
 
 
 window.addEventListener('scroll', () => {
