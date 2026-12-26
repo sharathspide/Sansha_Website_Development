@@ -9,13 +9,16 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./Styling/index_styling.css">
-    <link rel="icon" href="" type="image/png">
+    <link rel="icon" href="./Assets/SSE_Logo_NoCircle.svg" type="image/png">
 </head>
 <body>
     <header class="nav_section">
         <nav class="nav">
             <a class="brand" href="#home" aria-label="Sansha Synergy Enterprises home">
-                <div class="logo"><span>SSE</span></div>
+                <div class="logo">
+                    <img src="./Assets/SSE_Logo_NoCircle.svg" alt="sansha synergy enterprises logo">
+                    <!-- <span>SSE</span> -->
+                </div>
                 <div class="logo_name">
                     <h1>SANSHA SYNERGY ENTERPRISES</h1>
                     <h5>ENGINEERING FOR FUTURE</h5>
@@ -169,7 +172,11 @@
             <div class="contact_details">
                 <div class="contact_details_card">
                     <div class="contact_detail">
-                        <span class="detail_icon" aria-hidden="true">&#9679;</span>
+                        <span class="detail_icon" aria-hidden="true">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/>
+                            </svg>
+                        </span>
                         <div>
                             <h3>Our Office</h3>
                             <address>No.17/A, 5th Street, Indra Nagar, Puthagaram, Vinayagapuram, Chennai - 600099</address>
@@ -180,6 +187,17 @@
                         <div>
                             <h3>Phone</h3>
                             <span>9344829638</span>
+                        </div>
+                    </a>
+                    <a class="contact_detail" href="mailto:sanshasynergyenterprises@gmail.com">
+                        <span class="detail_icon detail_email" aria-hidden="true">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M2 4h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm10 9L3.8 7.5v10h16.4v-10L12 13zm7.2-7H4.8L12 11.2 19.2 6z"/>
+                            </svg>
+                        </span>
+                        <div>
+                            <h3>Email</h3>
+                            <span>sanshasynergyenterprises@gmail.com</span>
                         </div>
                     </a>
                 </div>
@@ -193,7 +211,7 @@
     </main>
     <footer class="site_footer">
         <div class="footer_shell">
-            <p>&copy; <span id="copyright_year">2026</span> Sansha Synergy Enterprises. All rights reserved.</p>
+            <p>&copy; <span id="copyright_year">2025</span> Sansha Synergy Enterprises. All rights reserved.</p>
         </div>
     </footer>
     <script src="./Action/index_action.js"></script>
